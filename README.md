@@ -2,7 +2,7 @@
 
 > If one day JS kills me, do not cry because I was smiling.
 
-- 🏛️ Currently building at **Arch**, in NYC
+- 🏛️ Currently building at [**Arch Lending**](https://archlending.com), in NYC
 - 🖥️ My corner of the internet: [garox.org](https://garox.org). It's an old Mac desktop in the browser, with posts, thoughts, projects and what I'm listening to.
 - 💬 Ask me about **TypeScript, React, WebAssembly, finance, life 🌱**
 
