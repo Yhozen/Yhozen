@@ -1,6 +1,5 @@
-# Hi, I'm Gabriel 👋
-
-> If one day JS kills me, do not cry because I was smiling.
+<h1 align="center">Hi 👋, I'm Gabriel</h1>
+<h3 align="center">If one day JS kills me, do not cry because I was smiling</h3>
 
 - 🏛️ Currently building at [**Arch Lending**](https://archlending.com), in NYC
 - 🖥️ My corner of the internet: [garox.org](https://garox.org). It's an old Mac desktop in the browser, with posts, thoughts, projects and what I'm listening to.
